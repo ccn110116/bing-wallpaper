@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](https://bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&w=1000)
-*[Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](https://bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg)*
+![Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](https://bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&w=1000)
+*[Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](https://bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg)*
 
 ------END IMAGE------
 
