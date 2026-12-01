@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](https://bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg&w=1000)
-*[The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](https://bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg)*
+![Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&w=1000)
+*[Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)*
 
 ------END IMAGE------
 
