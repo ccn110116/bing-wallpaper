@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&w=1000)
-*[Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)*
+![The historic city of Valletta, Malta (© RudyBalasko/Getty Images)](https://bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&w=1000)
+*[The historic city of Valletta, Malta (© RudyBalasko/Getty Images)](https://bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg)*
 
 ------END IMAGE------
 
