@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)](https://bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&w=1000)
-*[Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)](https://bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg)*
+![Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)](https://bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&w=1000)
+*[Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)](https://bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg)*
 
 ------END IMAGE------
 
