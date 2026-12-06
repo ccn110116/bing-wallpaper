@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)](https://bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&w=1000)
-*[Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)](https://bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg)*
+![Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)](https://bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&w=1000)
+*[Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)](https://bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg)*
 
 ------END IMAGE------
 
