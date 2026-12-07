@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)](https://bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&w=1000)
-*[Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)](https://bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg)*
+![American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)](https://bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&w=1000)
+*[American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)](https://bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg)*
 
 ------END IMAGE------
 
