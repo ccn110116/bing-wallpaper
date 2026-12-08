@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)](https://bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&w=1000)
-*[American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)](https://bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg)*
+![Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)](https://bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg&w=1000)
+*[Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)](https://bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg)*
 
 ------END IMAGE------
 
