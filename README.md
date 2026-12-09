@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)](https://bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg&w=1000)
-*[Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)](https://bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg)*
+![Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&w=1000)
+*[Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg)*
 
 ------END IMAGE------
 
