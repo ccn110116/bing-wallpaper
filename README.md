@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&w=1000)
-*[Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg)*
+![Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)](https://bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&w=1000)
+*[Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)](https://bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg)*
 
 ------END IMAGE------
 
