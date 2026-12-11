@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)](https://bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&w=1000)
-*[Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)](https://bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg)*
+![Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)](https://bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&w=1000)
+*[Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)](https://bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg)*
 
 ------END IMAGE------
 
