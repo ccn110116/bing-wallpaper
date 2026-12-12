@@ -3,8 +3,8 @@
 
 -----BEGIN IMAGE-----
 
-![Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)](https://bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&w=1000)
-*[Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)](https://bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg)*
+![Poinsettia plant (© egiadone/Getty Images)](https://bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&w=1000)
+*[Poinsettia plant (© egiadone/Getty Images)](https://bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg)*
 
 ------END IMAGE------
 
